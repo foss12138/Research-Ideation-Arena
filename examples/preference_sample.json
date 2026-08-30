@@ -1,0 +1,16 @@
+[
+  {
+    "query_text": "[{\"title\": \"Example Seed Paper\", \"abstract\": \"Example abstract for public release.\"}]",
+    "agent_a_name": "GPT-5.1",
+    "agent_b_name": "Claude Sonnet 4.5",
+    "response_a": "## Title\nAdaptive Process Supervision for Multimodal Reasoning\n\n## Idea\nUse verifier-guided intermediate supervision to improve multimodal chain-of-thought reliability.",
+    "response_b": "## Title\nCross-Modal Program Traces for Vision-Language Research Ideation\n\n## Idea\nGenerate structured latent program traces and evaluate them with task-specific consistency checks.",
+    "dimension_results": {
+      "D0": "A",
+      "D1": "Tie",
+      "D2": "B",
+      "D3": "A",
+      "D4": "Tie"
+    }
+  }
+]
